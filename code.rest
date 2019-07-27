@@ -1,4 +1,7 @@
 --the functions below can help you while writing a text.
+--paste this below at the absolute top of your code:
+
+
 local _break = "<br>"
 local linestrike = "<hr>"
 
