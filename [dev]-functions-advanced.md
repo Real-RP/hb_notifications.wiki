@@ -8,8 +8,8 @@ paste this below at the absolute top of your code and you are almost done:
 <pre>
 
 --the functions below can help you while writing a text.
-local _break = "<br>"
-local linestrike = "<hr>"
+`local _break = "<br>"`
+`local linestrike = "<hr>"`
 
 function color(color, text) return "<font color="..color..">"..text.."</font>" end
 function underlined(text) return "<u>"..text.."</u>" end
