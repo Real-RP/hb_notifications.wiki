@@ -7,9 +7,10 @@ paste this below at the absolute top of your code and you are almost done:
 
 <pre>
 
+<code>
 --the functions below can help you while writing a text.
-local _break = "<--[[ ]]br--[[ ]]>"
-local linestrike = "<--[[ ]]hr--[[ ]]>"
+local _break = "<br>"
+local linestrike = "<hr>"
 
 function color(color, text) return "<font color="..color..">"..text.."</font>" end
 function underlined(text) return "<u>"..text.."</u>" end
@@ -18,7 +19,7 @@ function small(text) return "<small>"..text.."</small>" end
 function strikethrough(text) return "<del>"..text.."</del>" end
 function italic(text) return "<i>"..text.."</i>" end
 function big(text) return "<big>"..text.."</big>" end
-
+</code>
 </pre>
 
 you can have a little example of every decoration here:
