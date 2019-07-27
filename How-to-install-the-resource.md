@@ -9,6 +9,6 @@ after that, you will probably have this as foldername: hb_notifications-master. 
 
 3. open your server.cfg file and put 'start hb_notifications' (without quotations) at the very top to make sure that everything works fine.
 
-4. restart your server and it should be done. (you can test it with the command: /sendtestmsg)7
+4. restart your server and it should be done. (you can test it with the command: /sendtestmsg)
 
 **don't forget to edit the config to your needings**
