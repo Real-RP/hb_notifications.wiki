@@ -38,6 +38,17 @@ options are: true / false
 
 --------------
 
+on server side:
+the syntax is almost the same! I'll explain a little bit:
+
+**TriggerClientEvent("hb_notifications:display", source, "position", "text", "color", time, sound)**
+
+as you can see, the syntax is almost the same. Everything that has changed is TriggerEvent to TriggerClientEvent, and the fact that we got a new value, called:
+
+the **source**, this value explain who get's the message. If you want that the person that Triggers the server Event get's the message, then you can leave it exactly like this and you will have not to worry about this value. But with this value you can do something important, if you replace 'source' with '-1' it will send the message to everyone on your server.
+Might be something that some of you want to use.
+
+everything else is the same as on client side.
 more deeper informations can be found on the next page.
 
 this was everything about the basics.
