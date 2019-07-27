@@ -1,1 +1,1 @@
-test
+[how to install the resource](https://github.com/Real-RP/hb_notifications/wiki/How-to-install-the-resource)
