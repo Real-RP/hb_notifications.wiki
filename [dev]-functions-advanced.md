@@ -3,11 +3,10 @@ Hey! You made it to this page! Great.
 I made on update 1.3 some functions that should help you in chat designing and more, so let's get started.
 
 how to:
-paste this below at the absolute top of your code and you are almost done:
+paste [this](https://github.com/Real-RP/hb_notifications/wiki/code) at the absolute top of your code and you are almost done:
 
 <pre>
 
-you can have a little example of every decoration here
 
 <hr>
 
