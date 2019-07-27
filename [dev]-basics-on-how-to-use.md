@@ -3,6 +3,7 @@
 if you are a developer you are at the right place, if not you should probably not be here, or look at the basics of lua before starting to try out something here...
 
 **Syntax**
+
 The message system has a syntax, 
 the syntax explains how to use the TriggerEvent and TriggerClientEvent correctly. 
 
